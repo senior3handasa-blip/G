@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع تجريبي - GitHub Pages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>أهلاً بك في موقعي الأول! 🚀</h1>
+        <p>تم رفع هذا الموقع بنجاح على استضافة <strong>GitHub Pages</strong> المجانية.</p>
+        <button id="magicBtn">اضغط للتجربة</button>
+        <p id="message" class="hidden">مبروك! الموقع يعمل بشكل ممتاز 🎉</p>
+    </div>
+
+    <script>
+        const btn = document.getElementById('magicBtn');
+        const msg = document.getElementById('message');
+        btn.addEventListener('click', () => {
+            msg.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
